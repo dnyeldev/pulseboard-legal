@@ -135,7 +135,7 @@
     <p>We use Sentry to receive crash reports, error reports, app session health and a sample of performance traces. These include device type, operating system version, app version and technical details of the error. Some reports include your account ID so we can investigate a problem. We remove authentication headers, cookies and request bodies before a report is sent, and we do not send your email address or name. Daybrief does not include an advertising SDK or a separate product analytics SDK.</p>
 
     <p><strong>Subscription Data</strong></p>
-    <p>If you subscribe to Daybrief Pro, payment processing is handled entirely by Apple (App Store) or Google (Play Store) through RevenueCat. We do not collect or store your payment card details. RevenueCat identifies you by your account ID, or by an anonymous ID if you buy as a guest. We receive only subscription status, purchase date, and expiration information. If you start the free trial, we store its start and end dates with your account.</p>
+    <p>If you subscribe to Daybrief Pro, payment processing is handled entirely by Apple (App Store) or Google (Play Store) through RevenueCat. We do not collect or store your payment card details. RevenueCat identifies you by your account ID, or by an anonymous ID if you buy as a guest. A guest purchase is tied to your App Store or Google Play account, not to a Daybrief account. We receive only subscription status, purchase date, and expiration information. If you start the free trial, we store its start and end dates with your account.</p>
 
     <p><strong>AI Features</strong></p>
     <p>The AI chat feature from earlier versions is switched off in this version of the app, so no chat messages are collected or sent to an AI provider. See Section 3 for how we use AI on our servers to read public bulletins; that processing does not involve your data.</p>
@@ -152,7 +152,7 @@
     <h2>3. Third-Party Services</h2>
     <p>Daybrief uses the following third-party services, each with their own privacy policies:</p>
     <ul>
-      <li><strong>Supabase</strong> — authentication, database and server functions (<a href="https://supabase.com/privacy" target="_blank">privacy policy</a>)</li>
+      <li><strong>Supabase</strong> — authentication, database and server functions. Sign-in emails (verification codes, login links and password reset) are sent through Supabase's authentication service. (<a href="https://supabase.com/privacy" target="_blank">privacy policy</a>)</li>
       <li><strong>Apple and Google sign-in</strong> — only if you choose to sign in with Apple or Google</li>
       <li><strong>RevenueCat</strong> — subscription management (<a href="https://www.revenuecat.com/privacy" target="_blank">privacy policy</a>)</li>
       <li><strong>Apple App Store / Google Play Store</strong> — payment processing</li>
@@ -167,10 +167,11 @@
     <p><strong>Public data sources.</strong> The information in the app comes from PAGASA, PHIVOLCS, USGS, GDACS, the Department of Energy (DOE), the Department of Agriculture, Meralco, Yahoo Finance, CoinGecko, and the news feeds of Rappler, GMA News, Inquirer.net, PhilStar, Manila Times, BusinessWorld, Sun Star and Interaksyon. The app downloads some of this directly from the source, in some cases through the rss2json feed converter, and loads publisher icons from Google. When it does, that service sees your device's IP address and standard request details, as with any website visit. We do not send them your account information.</p>
 
     <h2>4. Data Storage and Security</h2>
+    <p>Your account data is stored on Supabase's cloud servers, which are located outside the Philippines. The other services listed in Section 3 also process data outside the Philippines; Sentry, for example, receives crash reports in the United States. By using Daybrief, your data is transferred to and processed in those locations.</p>
     <p>Your data is stored securely using Supabase's cloud infrastructure with encryption at rest and in transit. We implement industry-standard security measures to protect your information. However, no method of electronic storage or transmission is 100% secure, and we cannot guarantee absolute security.</p>
 
     <h2>5. Data Retention</h2>
-    <p>We retain your account data for as long as your account is active. Crash and performance reports are kept by Sentry until they expire under its retention period. You may request deletion of your data at any time (see Section 9).</p>
+    <p>We retain your account data for as long as your account is active. Crash and performance reports are kept by Sentry for a limited period set by our Sentry plan, and Sentry then deletes them automatically; we keep no separate copy. You may request deletion of your data at any time (see Section 9).</p>
 
     <h2>6. Children's Privacy</h2>
     <p>Daybrief is not directed at children under the age of 13. We do not knowingly collect personal information from children under 13. If we become aware that we have collected data from a child under 13, we will delete it promptly. If you believe a child has provided us with personal data, please contact us.</p>
